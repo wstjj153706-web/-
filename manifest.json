@@ -1,0 +1,9 @@
+{
+    "display_name": "📊 状态栏 1.0 (全息内窥终极版)",
+    "loading_order": 99,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "author": "SoliUmbra",
+    "version": "1.0.0"
+}
